@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jagoci Inn Hotel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="logo">Jagoci Inn</div>
+  <div class="nav-links">
+    <a href="#about">Tentang</a>
+    <a href="#rooms">Kamar</a>
+    <a href="#booking">Booking</a>
+    <a href="#maps">Maps</a>
+    <a href="#footer-info">Kontak</a>
+  </div>
+  <div class="menu-toggle" id="menuToggle">☰</div>
+</nav>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="close-menu" id="closeMenu">✕</div>
+  <a href="#about">Tentang Hotel</a>
+  <a href="#rooms">Kamar</a>
+  <a href="#booking">Booking</a>
+  <a href="#maps">Maps</a>
+  <a href="#footer-info">Kontak</a>
+</div>
+
+<header>
+  <div class="header-slider">
+    <div class="slide active"><img src="header1.jpg" alt=""></div>
+    <div class="slide"><img src="header2.jpg" alt=""></div>
+    <div class="slide"><img src="header3.jpg" alt=""></div>
+    <div class="slide"><img src="header4.jpg" alt=""></div>
+    <div class="slide"><img src="header5.jpg" alt=""></div>
+    <div class="slide"><img src="header6.jpg" alt=""></div>
+  <div class="overlay"></div>
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Jagoci Inn Hotel</h1>
+      <p>Nikmati pengalaman menginap modern dengan kenyamanan premium, desain elegan, dan pelayanan terbaik untuk keluarga maupun bisnis.</p>
+      <a href="#rooms" class="btn">Lihat Kamar</a>
+    </div>
+</header>
+
+<section id="about">
+  <div class="section-title">
+    <h2>Tentang Hotel</h2>
+    <p>modern hotel terbaik untuk kenyamanan premium Anda</p>
+  </div>
+  <div class="about-container">
+    <div class="about-image"><img src="header3.jpg" alt=""></div>
+    <div class="about-content">
+      <h3>Jagoci Inn Hotel</h3>
+      <p>Jagoci Inn merupakan hotel modern dengan konsep luxury menghadirkan kenyamanan premium, desain elegan, fasilitas lengkap dan parkir yang luas untuk pengalaman menginap terbaik Anda.</p>
+      <p>Nikmati pelayanan profesional, kamar modern, WiFi cepat, smart TV, breakfast, serta suasana eksklusif untuk kebutuhan keluarga maupun perjalanan bisnis.</p>
+      <p>Dengan lokasi strategis di Aceh Tamiang, Jagoci Inn menjadi pilihan terbaik untuk Anda yang mengutamakan kenyamanan, kebersihan, dan pelayanan berkualitas.</p>
+      <a href="#booking" class="btn">Booking Sekarang</a>
+    </div>
+</section>
+
+<section id="rooms">
+  <div class="section-title">
+    <h2>Type Kamar Hotel</h2>
+    <p>Nikmati pengalaman menginap premium terbaik</p>
+  </div>
+  <div class="room-container">
+
+    <div class="room-card">
+      <div class="slider">
+        <div class="slides">
+          <img src="superior1.jpg" alt="">
+          <img src="superior2.jpg" alt="">
+          <img src="superior3.jpg" alt="">
+          <img src="superior4.jpg" alt="">
+          <img src="superior5.jpg" alt="">
+        </div>
+        <div class="slider-controls">
+          <button class="prev">❮</button>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="next">❯</button>
+        </div>
+      <div class="room-content">
+        <h3>Superior Room</h3>
+        <div class="price">Rp 400.000 / malam</div>
+        <div class="facilities">
+          <span>TV Android</span>
+          <span>AC</span>
+          <span>WiFi</span>
+          <span>Breakfast</span>
+          <span>Single Bed</span>
+          <span>Twin Bed</span>
+          <p>Masukan pilihan Single atau Twin di menu catatan</p>
+        </div>
+    </div>
+
+    <div class="room-card">
+      <div class="slider">
+        <div class="slides">
+          <img src="deluxe1.jpg" alt="">
+          <img src="deluxe2.jpg" alt="">
+          <img src="deluxe3.jpg" alt="">
+          <img src="deluxe4.jpg" alt="">
+          <img src="deluxe5.jpg" alt="">
+        </div>
+        <div class="slider-controls">
+          <button class="prev">❮</button>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="next">❯</button>
+        </div>
+      <div class="room-content">
+        <h3>Deluxe Room</h3>
+        <div class="price">Rp 550.000 / malam</div>
+        <div class="facilities">
+          <span>TV Al</span>
+          <span>AC</span>
+          <span>WiFi</span>
+          <span>Breakfast</span>
+          <span>Freezer Box</span>
+          <span>Single Bed</span>
+          <span>Twin Bed</span>
+          <p>Masukan pilihan Single atau Twin di menu catatan</p>
+        </div>
+    </div>
+
+    <div class="room-card">
+      <div class="slider">
+        <div class="slides">
+          <img src="vip1.jpg" alt="">
+          <img src="vip2.jpg" alt="">
+          <img src="vip3.jpg" alt="">
+          <img src="vip4.jpg" alt="">
+          <img src="vip5.jpg" alt="">
+          <img src="vip6.jpg" alt="">
+        </div>
+        <div class="slider-controls">
+          <button class="prev">❮</button>
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="next">❯</button>
+        </div>
+      <div class="room-content">
+        <h3>VIP Room</h3>
+        <div class="price">Rp 1.000.000 / malam</div>
+        <div class="facilities">
+          <span>TV Ultra</span>
+          <span>AC</span>
+          <span>Netflix</span>
+          <span>Freezer box</span>
+          <span>Mini Bar</span>
+          <span>Balcony</span>
+          <span>Luxury Bed</span>
+          <span>Breakfast</span>
+          <span>Fruit</span>
+          <span>Snack</span>
+          <span>Drink</span>
+        </div>
+    </div>
+</section>
+
+<section id="booking">
+  <div class="section-title">
+    <h2>Booking Hotel</h2>
+    <p class="booking-subtitle">Nikmati proses booking kamar yang cepat, mudah, aman, dan nyaman untuk pengalaman menginap terbaik Anda.</p>
+  </div>
+  <div class="booking-container">
+    <div class="booking-form">
+      <input type="text" id="inputName" placeholder="Nama Lengkap">
+      <input type="email" id="inputEmail" placeholder="Email">
+      <input type="tel" id="inputPhone" placeholder="Nomor WhatsApp">
+      <div id="roomWrapper">
+        <div class="room-item">
+          <div class="booking-grid">
+            <select class="roomType">
+              <option value="0">Pilih Tipe Kamar</option>
+              <option value="400000">Superior Room</option>
+              <option value="550000">Deluxe Room</option>
+              <option value="1000000">VIP Room</option>
+            </select>
+            <input type="date" class="checkin">
+            <input type="date" class="checkout">
+          </div>
+          <div class="room-total">Total : <span class="subtotal">Rp 0</span></div>
+          <button type="button" class="remove-room">Hapus Kamar</button>
+        </div>
+      <button type="button" class="add-room" id="addRoomBtn">+ Tambah Kamar</button>
+      <div class="grand-total">
+        <h3>Total Booking</h3>
+        <div id="grandTotal">Rp 0</div>
+      <select id="paymentMethod">
+        <option value="">Metode Pembayaran</option>
+        <option value="bank">Transfer Bank</option>
+        <option value="qris">QRIS</option>
+      </select>
+      <div id="paymentDetail" class="payment-detail"></div>
+      <textarea id="inputNote" rows="5" placeholder="Catatan tambahan"></textarea>
+      <div class="payment-info">Lakukan pembayaran terlebih dahulu sesuai metode yang dipilih, lalu masukan bukti pembayaran di bawah ini.</div>
+      <div class="upload-box">
+        <label for="paymentProof" class="upload-label">📤 Upload Bukti Pembayaran</label>
+        <input type="file" id="paymentProof" accept="image/*" style="display:none;">
+        <div class="preview-container" id="previewContainer">
+          <img id="previewImage" src="" alt="Preview Bukti Pembayaran">
+        </div>
+      <button class="booking-btn" id="submitBooking">Selesaikan Booking</button>
+      <div id="statusBooking" style="margin-top:15px;font-weight:600;text-align:center;"></div>
+  </div>
+</section>
+
+<section id="maps">
+  <div class="section-title">
+    <h2>Lokasi Hotel</h2>
+    <p>Temukan lokasi Jagoci Inn dengan mudah</p>
+  </div>
+  <div class="maps">
+    <iframe src="https://maps.google.com/maps?q=Jagoci%20Inn&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  </div>
+</section>
+
+<footer class="footer">
+  <h2>Jagoci Inn</h2>
+  <p>Hotel modern luxury dengan desain elegan dan fasilitas premium terbaik untuk pengalaman menginap yang nyaman dan eksklusif.</p>
+  <div class="footer-info" id="footer-info">
+    <div class="footer-info-item"><span>📍</span><p>Komplek BTN Satelit Graha, Aceh Tamiang</p></div>
+    <div class="footer-info-item"><span>📞</span><p>+62 821-1023-580</p></div>
+    <div class="footer-info-item"><span>📧</span><p>jagociinn97@gmail.com</p></div>
+  <div class="footer-bottom">© 2026 Jagoci Inn Hotel. All Rights Reserved.</div>
+</footer>
+
+<a href="https://wa.me/628211023580" class="whatsapp">☎</a>
+
+<script src="script.js"></script>
+</body>
+</html>
